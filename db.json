@@ -1,0 +1,26 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Myra"
+    },
+    {
+      "name": "Adrienne Mayer",
+      "id": 2
+    },
+    {
+      "name": "Mable McDermott",
+      "id": 3
+    },
+    {
+      "name": "Jo Kub",
+      "id": 4
+    },
+    {
+      "name": "Ana Funk",
+      "id": 5
+    }
+  ],
+  "albums": [],
+  "photos": []
+}
