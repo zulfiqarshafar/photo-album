@@ -12,6 +12,15 @@ function PhotosList({ album }) {
   };
 
   let content;
+  if (isFetching) {
+    content = <Skeleton times={4} className="h-8 w-8" />;
+  } else if (error) {
+    content = <div>Error loading photos...</div>;
+  } else {
+    content = data.map((photo) => (
+      <PhotosListItem key={photo.id} photo={photo} />
+    ));
+  }
 
   return (
     <div>
@@ -21,6 +30,7 @@ function PhotosList({ album }) {
           + Add Photo
         </Button>
       </div>
+      <div className="mx-8 flex flex-wrap justify-center">{content}</div>
     </div>
   );
 }
